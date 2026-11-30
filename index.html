@@ -4,14 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mirza Zubair | Aspiring Web Developer</title>
-  <meta name="description" content="Mirza Zubair — BSCS student and aspiring web developer from Gujrat, Pakistan. HTML, CSS, JavaScript, Bootstrap, React, Python, PHP & MySQL. See 12 real projects with live demos.">
+  <meta name="description" content="Mirza Zubair — BSCS student and aspiring web developer from Gujrat, Pakistan. HTML, CSS, JavaScript, Bootstrap, React, Python, PHP & MySQL. See 14 real projects with live demos.">
   <meta property="og:title" content="Mirza Zubair | Aspiring Web Developer">
-  <meta property="og:description" content="BSCS student from Gujrat, Pakistan. HTML, CSS, JavaScript, Bootstrap, React, Python, PHP & MySQL — 12 real projects with live demos.">
+  <meta property="og:description" content="BSCS student from Gujrat, Pakistan. HTML, CSS, JavaScript, Bootstrap, React, Python, PHP & MySQL — 14 real projects with live demos.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://mz128675-afk.github.io/portfolio-page/">
+  <meta property="og:url" content="https://mz128675-afk.github.io/">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Mirza Zubair | Aspiring Web Developer">
-  <meta name="twitter:description" content="BSCS student from Gujrat, Pakistan. HTML, CSS, JavaScript, Bootstrap, React, Python, PHP & MySQL — 12 real projects with live demos.">
+  <meta name="twitter:description" content="BSCS student from Gujrat, Pakistan. HTML, CSS, JavaScript, Bootstrap, React, Python, PHP & MySQL — 14 real projects with live demos.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230F2340'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-size='32' font-weight='bold' fill='%23E85D04' text-anchor='middle'%3EMZ%3C/text%3E%3C/svg%3E">
   <script type="application/ld+json">
   {
@@ -19,91 +19,229 @@
     "@type": "Person",
     "name": "Mirza Zubair",
     "jobTitle": "Aspiring Web Developer",
-    "url": "https://mz128675-afk.github.io/portfolio-page/",
+    "url": "https://mz128675-afk.github.io/",
+    "image": "https://mz128675-afk.github.io/profile.jpg",
     "sameAs": ["https://github.com/mz128675-afk"],
     "knowsAbout": ["HTML", "CSS", "JavaScript", "Bootstrap", "React", "Python", "PHP", "MySQL", "SQL", "Git"],
     "alumniOf": {"@type": "EducationalOrganization", "name": "GIMS Arid Agriculture University, Pir Mehr Ali Shah"},
     "address": {"@type": "PostalAddress", "addressLocality": "Gujrat", "addressCountry": "PK"}
   }
   </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="topNav">
     <div class="container">
-      <a class="navbar-brand" href="#">Mirza Zubair</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <a class="navbar-brand" href="#top"><span class="brand-mark">MZ</span> Mirza Zubair</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse" id="navMenu">
-        <ul class="navbar-nav ms-auto">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
           <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
           <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
           <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
           <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-lg-3"><a class="btn btn-nav" href="https://github.com/mz128675-afk" target="_blank" rel="noopener">GitHub &#8599;</a></li>
         </ul>
       </div>
     </div>
   </nav>
 
-  <header class="hero text-center">
+  <header class="hero" id="top">
     <div class="container">
-      <h1 id="greeting">Hi, I'm Mirza Zubair</h1>
-      <p class="lead">BSCS Student | Aspiring Web Developer</p>
-      <p>I'm building real projects step by step — HTML, CSS, JavaScript, Bootstrap, React, Python, PHP and MySQL — and growing toward full-stack development.</p>
-      <a class="btn btn-primary" href="#projects">See My Projects</a>
-      <a class="btn btn-outline-dark" href="https://github.com/mz128675-afk" target="_blank" rel="noopener">My GitHub</a>
+      <div class="row align-items-center">
+        <div class="col-lg-8">
+          <p class="hero-eyebrow"><span class="dot"></span> Available for freelance projects &amp; junior developer roles</p>
+          <h1><span id="greeting">Hi, I'm Mirza Zubair</span><br><span class="hero-role">I build websites and web apps.</span></h1>
+          <p class="hero-lead">I'm a BSCS student at GIMS, Gujrat. I build websites and web apps with HTML, CSS, JavaScript, React, Python, PHP and MySQL.</p>
+          <div class="hero-cta">
+            <a class="btn btn-hero-primary" href="#projects">View My Projects &#8595;</a>
+            <a class="btn btn-hero-outline" href="https://github.com/mz128675-afk" target="_blank" rel="noopener">GitHub Profile &#8599;</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat"><strong>14</strong><span>Projects with<br>live demos</span></div>
+            <div class="stat"><strong>9</strong><span>Skills<br>I work with</span></div>
+            <div class="stat"><strong>1</strong><span>Full-stack system<br>React + PHP + MySQL</span></div>
+          </div>
+        </div>
+        <div class="col-lg-4 mt-4 mt-lg-0">
+          <div class="hero-card">
+            <img class="hero-photo" src="profile.jpg" alt="Mirza Zubair" loading="eager">
+            <div class="hero-card-top"><div><strong>Mirza Zubair</strong><small>Aspiring Web Developer</small></div></div>
+            <ul class="hero-card-list">
+              <li><span>BSCS</span> GIMS, Gujrat</li>
+              <li><span>Focus</span> React &amp; full-stack PHP + MySQL</li>
+              <li><span>Goal</span> Freelance work &amp; a developer job</li>
+            </ul>
+            <a class="btn btn-hero-primary w-100" href="#contact">Contact me</a>
+          </div>
+        </div>
+      </div>
     </div>
   </header>
 
-  <section id="about" class="container my-5">
-    <h2>About Me</h2>
-    <p>I'm a BSCS student at GIMS Arid Agriculture University, Pir Mehr Ali Shah, in Gujrat, Pakistan, on the road to becoming a web developer. I completed a Full Stack Web Development course at RisingEdge Institute, and I learn by building — every project below is a real, working app with a live demo.</p>
-    <p>Right now I'm focused on React and full-stack work with PHP and MySQL, and I'm learning Tailwind CSS, Node.js/Express and REST APIs next. My goal is freelance work and a developer job, one project at a time.</p>
-  </section>
-
-  <section id="skills" class="container my-5">
-    <h2>Skills</h2>
-    <div class="row" id="skillsRow">
-      <div class="col-md-4 mb-3"><div class="card skill-card"><div class="card-body"><h5>HTML5</h5><p>Structure of every web page.</p></div></div></div>
-      <div class="col-md-4 mb-3"><div class="card skill-card"><div class="card-body"><h5>CSS3 + Bootstrap</h5><p>Styling and responsive layouts.</p></div></div></div>
-      <div class="col-md-4 mb-3"><div class="card skill-card"><div class="card-body"><h5>JavaScript</h5><p>Interactivity and logic.</p></div></div></div>
-      <div class="col-md-4 mb-3"><div class="card skill-card"><div class="card-body"><h5>React JS</h5><p>Components, state and hooks — completed at university.</p></div></div></div>
-      <div class="col-md-4 mb-3"><div class="card skill-card"><div class="card-body"><h5>Python</h5><p>CLI apps and scripting — completed at university.</p></div></div></div>
-      <div class="col-md-4 mb-3"><div class="card skill-card"><div class="card-body"><h5>PHP</h5><p>Server-side logic and REST-style APIs with PDO.</p></div></div></div>
-      <div class="col-md-4 mb-3"><div class="card skill-card"><div class="card-body"><h5>MySQL</h5><p>Databases, tables and queries.</p></div></div></div>
-      <div class="col-md-4 mb-3"><div class="card skill-card"><div class="card-body"><h5>SQL</h5><p>Databases and queries.</p></div></div></div>
-      <div class="col-md-4 mb-3"><div class="card skill-card"><div class="card-body"><h5>Git &amp; GitHub</h5><p>Version control and portfolio.</p></div></div></div>
-      <div class="col-md-4 mb-3"><div class="card skill-card"><div class="card-body"><h5>Currently Learning</h5><p>Tailwind CSS, Node.js/Express, REST APIs.</p></div></div></div>
+  <section id="about" class="section">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-9">
+          <p class="kicker">About me</p>
+          <h2>A bit about me.</h2>
+          <p class="section-lead">I'm a BSCS student at GIMS Arid Agriculture University, Pir Mehr Ali Shah, in Gujrat, Pakistan. I learn by building — all 14 projects below are real apps with live demos you can try.</p>
+          <p class="section-lead">Right now I work mostly with React and full-stack PHP + MySQL. I'm learning Tailwind CSS, Node.js/Express and REST APIs next. I want to do freelance work and get a developer job.</p>
+        </div>
+      </div>
     </div>
   </section>
 
-  <section id="projects" class="container my-5">
-    <h2>Projects</h2>
-    <div class="row">
-      <div class="col-md-4 mb-3"><div class="card h-100"><div class="card-body"><h5>Portfolio Page</h5><p>This very page — my first portfolio project.</p><p><a href="https://mz128675-afk.github.io/portfolio-page/" target="_blank" rel="noopener">Live demo</a> · <a href="https://github.com/mz128675-afk/portfolio-page" target="_blank" rel="noopener">GitHub repo</a></p></div></div></div>
-      <div class="col-md-4 mb-3"><div class="card h-100"><div class="card-body"><h5>Student Cards</h5><p>Student cards built from a JavaScript array using map().</p><p><a href="https://mz128675-afk.github.io/student-cards/" target="_blank" rel="noopener">Live demo</a> · <a href="https://github.com/mz128675-afk/student-cards" target="_blank" rel="noopener">GitHub repo</a></p></div></div></div>
-      <div class="col-md-4 mb-3"><div class="card h-100"><div class="card-body"><h5>GPA Calculator</h5><p>Semester GPA from subjects, marks and credit hours.</p><p><a href="https://mz128675-afk.github.io/gpa-calculator/" target="_blank" rel="noopener">Live demo</a> · <a href="https://github.com/mz128675-afk/gpa-calculator" target="_blank" rel="noopener">GitHub repo</a></p></div></div></div>
-      <div class="col-md-4 mb-3"><div class="card h-100"><div class="card-body"><h5>To-Do App</h5><p>Daily task list — add, tick off, delete, with tasks saved in the browser.</p><p><a href="https://mz128675-afk.github.io/to-do-app/" target="_blank" rel="noopener">Live demo</a> · <a href="https://github.com/mz128675-afk/to-do-app" target="_blank" rel="noopener">GitHub repo</a></p></div></div></div>
-      <div class="col-md-4 mb-3"><div class="card h-100"><div class="card-body"><h5>Student Search + Filter</h5><p>Live search over student cards using filter().</p><p><a href="https://mz128675-afk.github.io/student-search-filter/" target="_blank" rel="noopener">Live demo</a> · <a href="https://github.com/mz128675-afk/student-search-filter" target="_blank" rel="noopener">GitHub repo</a></p></div></div></div>
-      <div class="col-md-4 mb-3"><div class="card h-100"><div class="card-body"><h5>Login Page</h5><p>Login form with a fixed-credential check (try admin / 12345).</p><p><a href="https://mz128675-afk.github.io/login-page/" target="_blank" rel="noopener">Live demo</a> · <a href="https://github.com/mz128675-afk/login-page" target="_blank" rel="noopener">GitHub repo</a></p></div></div></div>
-      <div class="col-md-4 mb-3"><div class="card h-100"><div class="card-body"><h5>React Student Directory</h5><p>React app to search students, filter by department, and add or delete students.</p><p><a href="https://mz128675-afk.github.io/react-student-directory/" target="_blank" rel="noopener">Live demo</a> · <a href="https://github.com/mz128675-afk/react-student-directory" target="_blank" rel="noopener">GitHub repo</a></p></div></div></div>
-      <div class="col-md-4 mb-3"><div class="card h-100"><div class="card-body"><h5>FreshMart — General Store</h5><p>E-commerce store template: 6 categories, 10 products, search, wishlist and a working cart with checkout.</p><p><a href="https://mz128675-afk.github.io/freshmart-general-store/" target="_blank" rel="noopener">Live demo</a> · <a href="https://github.com/mz128675-afk/freshmart-general-store" target="_blank" rel="noopener">GitHub repo</a></p></div></div></div>
-      <div class="col-md-4 mb-3"><div class="card h-100"><div class="card-body"><h5>Blood Donation System</h5><p>Full-stack exhibition project (React + PHP + MySQL): find donors by blood group and city, register donors, request blood, admin dashboard.</p><p><a href="https://mz128675-afk.github.io/blood-donation-system/" target="_blank" rel="noopener">Live demo</a> · <a href="https://github.com/mz128675-afk/blood-donation-system" target="_blank" rel="noopener">GitHub repo</a></p></div></div></div>
-      <div class="col-md-4 mb-3"><div class="card h-100"><div class="card-body"><h5>React Expense Tracker</h5><p>Track income and expenses with categories, per-category breakdown and totals, saved in the browser.</p><p><a href="https://mz128675-afk.github.io/react-expense-tracker/" target="_blank" rel="noopener">Live demo</a> · <a href="https://github.com/mz128675-afk/react-expense-tracker" target="_blank" rel="noopener">GitHub repo</a></p></div></div></div>
-      <div class="col-md-4 mb-3"><div class="card h-100"><div class="card-body"><h5>React Quiz App</h5><p>MCQ quiz with 10 questions, a timer per question, instant feedback, score and full answer review.</p><p><a href="https://mz128675-afk.github.io/react-quiz-app/" target="_blank" rel="noopener">Live demo</a> · <a href="https://github.com/mz128675-afk/react-quiz-app" target="_blank" rel="noopener">GitHub repo</a></p></div></div></div>
-      <div class="col-md-4 mb-3"><div class="card h-100"><div class="card-body"><h5>React Notes App</h5><p>Notes with pin, live search, sorting, colours and word count — everything saved in the browser.</p><p><a href="https://mz128675-afk.github.io/react-notes-app/" target="_blank" rel="noopener">Live demo</a> · <a href="https://github.com/mz128675-afk/react-notes-app" target="_blank" rel="noopener">GitHub repo</a></p></div></div></div>
+  <section id="services" class="section section-alt">
+    <div class="container">
+      <p class="kicker">Services</p>
+      <h2>What I can build for you.</h2>
+      <p class="section-lead">Each service below has a real project behind it — try the live demo.</p>
+      <div class="row g-3">
+        <div class="col-md-6 col-lg-3"><div class="service-card"><h3>Business &amp; Portfolio Websites</h3><p>Fast, responsive websites with HTML, CSS and Bootstrap.</p><p class="service-proof">Example: <a href="https://mz128675-afk.github.io/freshmart-general-store/" target="_blank" rel="noopener">FreshMart store</a></p></div></div>
+        <div class="col-md-6 col-lg-3"><div class="service-card"><h3>React Web Apps</h3><p>Interactive apps with React — search, filters, forms and saved data.</p><p class="service-proof">Example: <a href="https://mz128675-afk.github.io/react-expense-tracker/" target="_blank" rel="noopener">Expense Tracker</a></p></div></div>
+        <div class="col-md-6 col-lg-3"><div class="service-card"><h3>Full-Stack Systems</h3><p>Complete systems with React frontend, PHP API and MySQL database.</p><p class="service-proof">Example: <a href="https://mz128675-afk.github.io/blood-donation-system/" target="_blank" rel="noopener">Blood Donation System</a></p></div></div>
+        <div class="col-md-6 col-lg-3"><div class="service-card"><h3>Tools &amp; Calculators</h3><p>Small useful tools — calculators, trackers and quizzes that work in the browser.</p><p class="service-proof">Example: <a href="https://mz128675-afk.github.io/gpa-calculator/" target="_blank" rel="noopener">GPA Calculator</a></p></div></div>
+      </div>
     </div>
   </section>
 
-  <section id="contact" class="container my-5 text-center">
-    <h2>Contact</h2>
-    <p>Find my work on <a href="https://github.com/mz128675-afk" target="_blank" rel="noopener">GitHub</a>.</p>
+  <section id="skills" class="section">
+    <div class="container">
+      <p class="kicker">Skills</p>
+      <h2>What I can actually do.</h2>
+      <p class="section-lead">These are the technologies I have used in real projects.</p>
+      <div class="row g-3">
+        <div class="col-md-4"><div class="skill-card"><span class="skill-tag">Core</span><h3>HTML5</h3><p>Structure of every web page.</p></div></div>
+        <div class="col-md-4"><div class="skill-card"><span class="skill-tag">Core</span><h3>CSS3 + Bootstrap</h3><p>Styling and responsive layouts.</p></div></div>
+        <div class="col-md-4"><div class="skill-card"><span class="skill-tag">Core</span><h3>JavaScript</h3><p>Interactivity and logic.</p></div></div>
+        <div class="col-md-4"><div class="skill-card"><span class="skill-tag">Core</span><h3>React JS</h3><p>Components, state and hooks — completed at university.</p></div></div>
+        <div class="col-md-4"><div class="skill-card"><span class="skill-tag">Core</span><h3>Python</h3><p>CLI apps and scripting — completed at university.</p></div></div>
+        <div class="col-md-4"><div class="skill-card"><span class="skill-tag">Core</span><h3>PHP</h3><p>Server-side logic and REST-style APIs with PDO.</p></div></div>
+        <div class="col-md-4"><div class="skill-card"><span class="skill-tag">Core</span><h3>MySQL</h3><p>Databases, tables and queries.</p></div></div>
+        <div class="col-md-4"><div class="skill-card"><span class="skill-tag">Core</span><h3>SQL</h3><p>Databases and queries.</p></div></div>
+        <div class="col-md-4"><div class="skill-card"><span class="skill-tag">Core</span><h3>Git &amp; GitHub</h3><p>Version control and portfolio.</p></div></div>
+      </div>
+      <div class="learning-box">
+        <div>
+          <h3>Currently learning</h3>
+          <p>I'm learning these now — not claimed as skills yet.</p>
+        </div>
+        <div class="learning-pills"><span>Tailwind CSS</span><span>Node.js &amp; Express</span><span>REST APIs</span></div>
+      </div>
+    </div>
   </section>
 
-  <footer class="bg-dark text-white text-center py-3">
-    <p class="mb-0">&copy; <span id="year"></span> Mirza Zubair. Built with HTML, CSS, Bootstrap and JavaScript.</p>
+  <section id="education" class="section section-alt">
+    <div class="container">
+      <p class="kicker">Education</p>
+      <h2>Where I study.</h2>
+      <div class="row g-3">
+        <div class="col-md-12">
+          <div class="edu-card">
+            <p class="edu-type">Degree — in progress</p>
+            <h3>BS Computer Science</h3>
+            <p>GIMS Arid Agriculture University, Pir Mehr Ali Shah — Gujrat, Pakistan</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <div class="container">
+      <p class="kicker">Projects</p>
+      <h2>My projects.</h2>
+      <p class="section-lead">14 projects — click a demo and try it. Source code is on GitHub.</p>
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button class="filter-btn active" data-filter="all">All projects</button>
+        <button class="filter-btn" data-filter="react">React</button>
+        <button class="filter-btn" data-filter="javascript">JavaScript</button>
+        <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
+      </div>
+
+      <article class="featured-card" data-category="fullstack">
+        <div class="featured-badge">Featured project</div>
+        <div class="row align-items-center">
+          <div class="col-lg-8">
+            <h3>Blood Donation Management System</h3>
+            <p>Full-stack exhibition project (React + PHP + MySQL): find donors by blood group and city, register donors, request blood, admin dashboard.</p>
+            <div class="tech-pills"><span>React</span><span>PHP</span><span>MySQL</span><span>Full-Stack</span></div>
+          </div>
+          <div class="col-lg-4 featured-links">
+            <a class="btn btn-hero-primary" href="https://mz128675-afk.github.io/blood-donation-system/" target="_blank" rel="noopener">Live Demo &#8599;</a>
+            <a class="btn btn-hero-outline" href="https://github.com/mz128675-afk/blood-donation-system" target="_blank" rel="noopener">GitHub Repo &#8599;</a>
+          </div>
+        </div>
+      </article>
+
+      <div class="row g-3" id="projectGrid">
+        <div class="col-md-6 col-lg-4 project-item" data-category="react">
+          <div class="project-card"><h3>React Student Directory</h3><p>React app to search students, filter by department, and add or delete students.</p><div class="tech-pills"><span>React</span><span>Vite</span><span>JavaScript</span></div><div class="project-links"><a href="https://mz128675-afk.github.io/react-student-directory/" target="_blank" rel="noopener">Live Demo &#8599;</a><a href="https://github.com/mz128675-afk/react-student-directory" target="_blank" rel="noopener">GitHub &#8599;</a></div></div>
+        </div>
+        <div class="col-md-6 col-lg-4 project-item" data-category="react">
+          <div class="project-card"><h3>React Expense Tracker</h3><p>Track income and expenses with categories, per-category breakdown and totals, saved in the browser.</p><div class="tech-pills"><span>React</span><span>Vite</span><span>localStorage</span></div><div class="project-links"><a href="https://mz128675-afk.github.io/react-expense-tracker/" target="_blank" rel="noopener">Live Demo &#8599;</a><a href="https://github.com/mz128675-afk/react-expense-tracker" target="_blank" rel="noopener">GitHub &#8599;</a></div></div>
+        </div>
+        <div class="col-md-6 col-lg-4 project-item" data-category="react">
+          <div class="project-card"><h3>React Quiz App</h3><p>MCQ quiz with 10 questions, a timer per question, instant feedback, score and full answer review.</p><div class="tech-pills"><span>React</span><span>Vite</span><span>JavaScript</span></div><div class="project-links"><a href="https://mz128675-afk.github.io/react-quiz-app/" target="_blank" rel="noopener">Live Demo &#8599;</a><a href="https://github.com/mz128675-afk/react-quiz-app" target="_blank" rel="noopener">GitHub &#8599;</a></div></div>
+        </div>
+        <div class="col-md-6 col-lg-4 project-item" data-category="react">
+          <div class="project-card"><h3>React Notes App</h3><p>Notes with pin, live search, sorting, colours and word count — everything saved in the browser.</p><div class="tech-pills"><span>React</span><span>Vite</span><span>localStorage</span></div><div class="project-links"><a href="https://mz128675-afk.github.io/react-notes-app/" target="_blank" rel="noopener">Live Demo &#8599;</a><a href="https://github.com/mz128675-afk/react-notes-app" target="_blank" rel="noopener">GitHub &#8599;</a></div></div>
+        </div>
+        <div class="col-md-6 col-lg-4 project-item" data-category="react">
+          <div class="project-card"><h3>React Calculator</h3><p>Full calculator with keyboard support, calculation history and real maths — 2 + 3 × 4 = 14.</p><div class="tech-pills"><span>React</span><span>Vite</span><span>JavaScript</span></div><div class="project-links"><a href="https://mz128675-afk.github.io/react-calculator/" target="_blank" rel="noopener">Live Demo &#8599;</a><a href="https://github.com/mz128675-afk/react-calculator" target="_blank" rel="noopener">GitHub &#8599;</a></div></div>
+        </div>
+        <div class="col-md-6 col-lg-4 project-item" data-category="fullstack">
+          <div class="project-card"><h3>PHP Student Records CRUD</h3><p>Add, edit, delete and search students saved in MySQL — 8 sample students, filters and CGPA stats.</p><div class="tech-pills"><span>PHP</span><span>MySQL</span><span>Bootstrap</span></div><div class="project-links"><a href="https://mz128675-afk.github.io/php-student-records-crud/" target="_blank" rel="noopener">Live Demo &#8599;</a><a href="https://github.com/mz128675-afk/php-student-records-crud" target="_blank" rel="noopener">GitHub &#8599;</a></div></div>
+        </div>
+        <div class="col-md-6 col-lg-4 project-item" data-category="javascript">
+          <div class="project-card"><h3>FreshMart — General Store</h3><p>E-commerce store template: 6 categories, 10 products, search, wishlist and a working cart with checkout.</p><div class="tech-pills"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><div class="project-links"><a href="https://mz128675-afk.github.io/freshmart-general-store/" target="_blank" rel="noopener">Live Demo &#8599;</a><a href="https://github.com/mz128675-afk/freshmart-general-store" target="_blank" rel="noopener">GitHub &#8599;</a></div></div>
+        </div>
+        <div class="col-md-6 col-lg-4 project-item" data-category="javascript">
+          <div class="project-card"><h3>GPA Calculator</h3><p>Semester GPA from subjects, marks and credit hours.</p><div class="tech-pills"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><div class="project-links"><a href="https://mz128675-afk.github.io/gpa-calculator/" target="_blank" rel="noopener">Live Demo &#8599;</a><a href="https://github.com/mz128675-afk/gpa-calculator" target="_blank" rel="noopener">GitHub &#8599;</a></div></div>
+        </div>
+        <div class="col-md-6 col-lg-4 project-item" data-category="javascript">
+          <div class="project-card"><h3>To-Do App</h3><p>Daily task list — add, tick off, delete, with tasks saved in the browser.</p><div class="tech-pills"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><div class="project-links"><a href="https://mz128675-afk.github.io/to-do-app/" target="_blank" rel="noopener">Live Demo &#8599;</a><a href="https://github.com/mz128675-afk/to-do-app" target="_blank" rel="noopener">GitHub &#8599;</a></div></div>
+        </div>
+        <div class="col-md-6 col-lg-4 project-item" data-category="javascript">
+          <div class="project-card"><h3>Student Cards</h3><p>Student cards built from a JavaScript array using map().</p><div class="tech-pills"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><div class="project-links"><a href="https://mz128675-afk.github.io/student-cards/" target="_blank" rel="noopener">Live Demo &#8599;</a><a href="https://github.com/mz128675-afk/student-cards" target="_blank" rel="noopener">GitHub &#8599;</a></div></div>
+        </div>
+        <div class="col-md-6 col-lg-4 project-item" data-category="javascript">
+          <div class="project-card"><h3>Student Search + Filter</h3><p>Live search over student cards using filter().</p><div class="tech-pills"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><div class="project-links"><a href="https://mz128675-afk.github.io/student-search-filter/" target="_blank" rel="noopener">Live Demo &#8599;</a><a href="https://github.com/mz128675-afk/student-search-filter" target="_blank" rel="noopener">GitHub &#8599;</a></div></div>
+        </div>
+        <div class="col-md-6 col-lg-4 project-item" data-category="javascript">
+          <div class="project-card"><h3>Login Page</h3><p>Login form with a fixed-credential check (try admin / 12345).</p><div class="tech-pills"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><div class="project-links"><a href="https://mz128675-afk.github.io/login-page/" target="_blank" rel="noopener">Live Demo &#8599;</a><a href="https://github.com/mz128675-afk/login-page" target="_blank" rel="noopener">GitHub &#8599;</a></div></div>
+        </div>
+        <div class="col-md-6 col-lg-4 project-item" data-category="javascript">
+          <div class="project-card"><h3>Portfolio Page</h3><p>This very page — my first portfolio project.</p><div class="tech-pills"><span>HTML</span><span>CSS</span><span>Bootstrap</span></div><div class="project-links"><a href="https://mz128675-afk.github.io/portfolio-page/" target="_blank" rel="noopener">Live Demo &#8599;</a><a href="https://github.com/mz128675-afk/portfolio-page" target="_blank" rel="noopener">GitHub &#8599;</a></div></div>
+        </div>
+      </div>
+      <p class="projects-note">All 14 projects are live on GitHub Pages with source code on GitHub.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact-section">
+    <div class="container text-center">
+      <p class="kicker kicker-light">Contact</p>
+      <h2>Want to work with me?</h2>
+      <p class="section-lead">Need a website, a web app, or a full-stack system? My work is all public — try the demos and read the code, then reach out on GitHub.</p>
+      <a class="btn btn-hero-primary btn-lg" href="https://github.com/mz128675-afk" target="_blank" rel="noopener">Visit My GitHub &#8599;</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p class="mb-1">&copy; <span id="year"></span> Mirza Zubair. Built with HTML, CSS, Bootstrap and JavaScript.</p>
+      <p class="footer-sub">BSCS student · GIMS, Gujrat · Aspiring Web Developer</p>
+    </div>
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
